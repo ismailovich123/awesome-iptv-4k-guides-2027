@@ -55,3 +55,10 @@ Curated, verified directory of **153+ practical 2027 streaming guides** covering
 - **FR Top 10 IPTV 4K Guide (2027):** https://colab.research.google.com/drive/1B1XjH9PMIa1af5m7izlmuHsmkL8xdLeg
 - **NL / BE / DE Top IPTV 4K Guide (2027):** https://colab.research.google.com/drive/18o6wURbeBGWkHMHfZ2o-fZ5Z1Tx40_gr
 - **USA / UK Best IPTV 4K Guide (2027):** https://colab.research.google.com/drive/1fBHwmolvGo0yd4cojff1m29bgzOouvv3
+
+## German Knowledge Hub (DE — 50 Guides)
+- **Germany (50 DE Guides):** https://ismailovich123.github.io/de-iptv-ratgeber-2027/ ([sitemap](https://ismailovich123.github.io/de-iptv-ratgeber-2027/sitemap.xml))
+- **Germany Colab Notebook (Public):** https://colab.research.google.com/drive/1kVzbc2wAu9Bf5NAIlveKzv6nalQS8C3m
+
+## Independent 2027 Review Hub
+- **Trustpilot IPTV Reviews 2027 (UK / USA / EU):** https://trustpilot.ai.studio/
