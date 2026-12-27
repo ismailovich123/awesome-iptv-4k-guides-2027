@@ -47,3 +47,11 @@ Curated, verified directory of **153+ practical 2027 streaming guides** covering
 ## Support
 - WhatsApp (24h test & setup support): `+33 6 44 65 05 33`
 - FR Hub Linktree: https://linktr.ee/sellamaismail1
+
+## English Knowledge Hub (USA / UK / Canada — 50 Guides)
+- **USA / UK / CA (50 EN Guides):** https://ismailovich123.github.io/en-iptv-guide-2027/ ([sitemap](https://ismailovich123.github.io/en-iptv-guide-2027/sitemap.xml))
+
+## Google Colab 2027 Reference Notebooks (Public)
+- **FR Top 10 IPTV 4K Guide (2027):** https://colab.research.google.com/drive/1B1XjH9PMIa1af5m7izlmuHsmkL8xdLeg
+- **NL / BE / DE Top IPTV 4K Guide (2027):** https://colab.research.google.com/drive/18o6wURbeBGWkHMHfZ2o-fZ5Z1Tx40_gr
+- **USA / UK Best IPTV 4K Guide (2027):** https://colab.research.google.com/drive/1fBHwmolvGo0yd4cojff1m29bgzOouvv3
